@@ -7,9 +7,10 @@
 
 .GameContainer {
   display: flex;
-  flex-wrap: wrap;
-  align-items: stretch;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
+  gap: 12px;
 }
 
 .Board {
@@ -18,10 +19,12 @@
   flex-wrap: wrap;
 }
 
-.PlayerContainer {
+.PlayerRow {
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  flex-direction: row;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
 }
 
 .GameConfiguration {

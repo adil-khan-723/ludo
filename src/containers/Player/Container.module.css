@@ -1,6 +1,9 @@
 .Container {
   display: flex;
-  flex-grow: 1;
+  flex-grow: 0;
+  min-width: 120px;
+  align-items: center;
+  justify-content: center;
 }
 
 .TopPlacement {
