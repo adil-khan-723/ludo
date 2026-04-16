@@ -67,17 +67,15 @@ class LudoBare extends React.PureComponent<IProps, IState> {
     return (
       <div className={styles.Container}>
         <div className={styles.GameContainer}>
-          <div className={styles.PlayerContainer}>
+          <div className={styles.PlayerRow}>
             <Player baseID={BaseID.BASE_1} placement='top' disabled={currentTurn !== BaseID.BASE_1}/>
-            <Player baseID={BaseID.BASE_3} placement='bottom' disabled={currentTurn !== BaseID.BASE_3}/>
+            <Player baseID={BaseID.BASE_2} placement='top' disabled={currentTurn !== BaseID.BASE_2}/>
           </div>
           <div className={styles.Board} style={getStyleObject(BOARD_SIZE, BOARD_SIZE)}>
-            {
-              this.renderBoardEntities()
-            }
+            {this.renderBoardEntities()}
           </div>
-          <div className={styles.PlayerContainer}>
-            <Player baseID={BaseID.BASE_2} placement='top' disabled={currentTurn !== BaseID.BASE_2}/>
+          <div className={styles.PlayerRow}>
+            <Player baseID={BaseID.BASE_3} placement='bottom' disabled={currentTurn !== BaseID.BASE_3}/>
             <Player baseID={BaseID.BASE_4} placement='bottom' disabled={currentTurn !== BaseID.BASE_4}/>
           </div>
         </div>
